@@ -47,7 +47,7 @@ export default function DoctorsManagementPage() {
       setOpen(false);
       fetchDoctors(hospitalId);
     } else {
-      toast({ title: 'Error', description: data.error, variant: 'destructive' });
+      toast({ title: 'Error', description: data.error });
     }
   };
 

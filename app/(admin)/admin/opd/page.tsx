@@ -48,7 +48,7 @@ export default function OpdManagementPage() {
       setOpen(false);
       fetchOpds(hospitalId);
     } else {
-      toast({ title: 'Error', description: data.error, variant: 'destructive' });
+      toast({ title: 'Error', description: data.error });
     }
   };
 

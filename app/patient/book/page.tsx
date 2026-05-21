@@ -58,7 +58,7 @@ export default function BookAppointmentPage() {
 
   const handleBooking = async () => {
     if(!selectedHospital || !selectedOpd || !selectedDoctor || !selectedDate) {
-      toast({ title: 'Error', description: 'Please fill all required fields', variant: 'destructive' });
+      toast({ title: 'Error', description: 'Please fill all required fields' });
       return;
     }
 
@@ -80,10 +80,10 @@ export default function BookAppointmentPage() {
         toast({ title: 'Success!', description: 'Appointment booked successfully' });
         router.push(`/patient/queue/${data.data.id}`);
       } else {
-        toast({ title: 'Booking Failed', description: data.error || 'An error occurred', variant: 'destructive' });
+        toast({ title: 'Booking Failed', description: data.error || 'An error occurred' });
       }
     } catch(e) {
-      toast({ title: 'Error', description: 'Network error occurred', variant: 'destructive' });
+      toast({ title: 'Error', description: 'Network error occurred' });
     } finally {
       setLoading(false);
     }
