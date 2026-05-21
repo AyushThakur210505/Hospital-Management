@@ -1,0 +1,17 @@
+{
+  "functions": {
+    "app/api/queue/stream/route.ts": {
+      "maxDuration": 60
+    }
+  },
+  "headers": [
+    {
+      "source": "/api/queue/stream",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-cache" },
+        { "key": "Content-Type", "value": "text/event-stream" },
+        { "key": "Connection", "value": "keep-alive" }
+      ]
+    }
+  ]
+}
